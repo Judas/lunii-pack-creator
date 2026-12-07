@@ -49,6 +49,7 @@ writeFileSync(
       version: appPkg.version,
       description: "Turns podcasts into Lunii story packs",
       author: "Lunii Pack Creator",
+      license: "GPL-3.0-or-later",
       main: "dist/main.cjs",
       dependencies: {
         "sherpa-onnx-node": pkgVersion("sherpa-onnx-node"),
@@ -69,6 +70,7 @@ const extraResources = [
   { from: voiceDir, to: `voices/${VOICE.name}` },
   { from: join(root, "resources/fonts"), to: "fonts" },
   { from: join(root, "resources/THIRD_PARTY_NOTICES.txt"), to: "THIRD_PARTY_NOTICES.txt" },
+  { from: join(root, "LICENSE"), to: "LICENSE.txt" },
   { from: ffmpegDir, to: "bin" },
 ];
 await builder({
@@ -100,7 +102,7 @@ await builder({
       allowToChangeInstallationDirectory: true,
       deleteAppDataOnUninstall: false,
       shortcutName: "Lunii Pack Creator",
-      license: join(root, "resources/THIRD_PARTY_NOTICES.txt"),
+      license: join(root, "LICENSE"),
     },
     // Not signed or notarized: macOS users have to clear the quarantine flag (see README).
     mac: { identity: null, category: "public.app-category.utilities", artifactName: "Lunii-Pack-Creator-${version}-mac-${arch}.${ext}" },

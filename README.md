@@ -53,3 +53,9 @@ Notes:
 - `sherpa-onnx-node` is pinned to 1.13.8: version 2 removed the built-in French phonemizer.
 - In Electron, TTS must call `generate({ enableExternalBuffer: false })`.
 - For scripted UI checks, `LPC_SMOKE=steps.json LPC_USER_DATA=/tmp/x npx electron apps/desktop` runs JS steps and saves screenshots (development only).
+
+## License
+
+GPL v3 or later, see [LICENSE](LICENSE). The voice engine links espeak-ng (GPL v3), so the app as a whole
+has to be distributed under the GPL. Third-party components and their licenses are listed in
+[resources/THIRD_PARTY_NOTICES.txt](resources/THIRD_PARTY_NOTICES.txt).
