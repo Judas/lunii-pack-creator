@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Les Petits Savants</title>
+  <description>Un podcast &amp; des sciences</description>
+  <itunes:image href="https://ex.com/cover.jpg"/>
+  <item><title>Les Petits Savants - S10E01 : Retour</title><guid>g10-1</guid><pubDate>Mon, 01 Sep 2025 08:00:00 GMT</pubDate>
+    <itunes:season>10</itunes:season><itunes:episode>1</itunes:episode><enclosure url="https://ex.com/10-1.mp3" length="1000" type="audio/mpeg"/></item>
+  <item><title>Bande-annonce saison 2</title><guid>trailer</guid><pubDate>Sun, 01 Jun 2025 08:00:00 GMT</pubDate>
+    <itunes:season>2</itunes:season><itunes:episodeType>trailer</itunes:episodeType><enclosure url="https://ex.com/t.mp3" type="audio/mpeg"/></item>
+  <item><title>Épisode 2 : La lune</title><guid>g2-2</guid><pubDate>Tue, 03 Jun 2025 08:00:00 GMT</pubDate>
+    <itunes:season>2</itunes:season><itunes:episode>2</itunes:episode><itunes:image href="https://ex.com/s2.jpg"/><itunes:duration>12:30</itunes:duration>
+    <enclosure url="https://ex.com/2-2.mp3" type="audio/mpeg"/></item>
+  <item><title>Épisode 1 : Le soleil</title><guid>g2-1</guid><pubDate>Mon, 02 Jun 2025 08:00:00 GMT</pubDate>
+    <itunes:season>2</itunes:season><itunes:episode>1</itunes:episode><itunes:image href="https://ex.com/s2.jpg"/>
+    <enclosure url="https://ex.com/2-1.mp3" type="audio/mpeg"/></item>
+  <item><title>Pas d'audio</title><guid>noaudio</guid></item>
+</channel>
+</rss>

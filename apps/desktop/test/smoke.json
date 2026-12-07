@@ -1,0 +1,46 @@
+[
+  {
+    "js": "window.__set = (el, v) => { const proto = el.tagName === 'SELECT' ? HTMLSelectElement.prototype : HTMLInputElement.prototype; Object.getOwnPropertyDescriptor(proto, 'value').set.call(el, v); el.dispatchEvent(new Event(el.tagName === 'SELECT' ? 'change' : 'input', { bubbles: true })); };\nwindow.__btn = (scope, text) => [...(scope || document).querySelectorAll('button')].find(b => b.textContent.trim() === text);\nwindow.__waitFor = (sel, ms) => new Promise((res) => { const t0 = Date.now(); const i = setInterval(() => { const el = document.querySelector(sel); if (el || Date.now() - t0 > ms) { clearInterval(i); res(el ? el.innerText : 'TIMEOUT'); } }, 500); });\n'helpers';\n; window.__marker = 'alive'"
+  },
+  {
+    "wait": 1000,
+    "shot": "{{dir}}/1-home.png"
+  },
+  {
+    "js": "__set(document.querySelector('.url-form input'), 'https://radiofrance-podcast.net/podcast09/podcast_b36923db-1d60-4fa3-a73d-b21a6d1d558b.xml'), 'typed'",
+    "wait": 200
+  },
+  {
+    "js": "__btn(null, 'Load podcast').click(), 'loading'"
+  },
+  {
+    "js": "__waitFor('.season', 60000).then(() => document.querySelectorAll('.season').length + ' seasons')"
+  },
+  {
+    "js": "document.querySelectorAll('.season').forEach(s => __btn(s, 'Untick all').click()), 'unticked'",
+    "wait": 300
+  },
+  {
+    "js": "(() => { const s = document.querySelectorAll('.season'); const tick = (si, ei) => s[si].querySelectorAll('.episode input[type=checkbox]')[ei].click(); tick(0, 1); tick(0, 2); tick(1, 0); return 'ticked'; })()",
+    "wait": 300
+  },
+  {
+    "js": "document.querySelectorAll('.season')[0].querySelectorAll('.episode')[1].click(), 'selected'",
+    "wait": 2500,
+    "shot": "{{dir}}/2-review.png"
+  },
+  {
+    "js": "[...document.querySelectorAll('.season')].map(s => [...s.querySelectorAll('.episode:not(.excluded)')].map(r => r.querySelector('.num').textContent + ' ' + r.querySelector('.row-title').value).join(', ')).join(' || ')"
+  },
+  {
+    "js": "__btn(null, 'Build pack').click(), 'build dialog'",
+    "wait": 500
+  },
+  {
+    "js": "__set(document.querySelector('.modal input'), '{{dir}}/pack.zip'), __btn(document.querySelector('.modal'), 'Start').click(), 'started'"
+  },
+  {
+    "js": "__waitFor('.result', 600000)",
+    "shot": "{{dir}}/3-done.png"
+  }
+]

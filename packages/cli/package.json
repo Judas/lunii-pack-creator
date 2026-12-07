@@ -1,0 +1,6 @@
+{
+  "name": "@lpc/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": { "@lpc/core": "*" }
+}

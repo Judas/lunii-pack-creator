@@ -1,0 +1,25 @@
+Lunii Pack Creator includes the following third-party components.
+
+FFmpeg (bin/ffmpeg or bin/ffmpeg.exe), see bin/LICENSE.txt. Source code: https://ffmpeg.org/download.html
+  Windows and Linux: LGPL builds from https://github.com/FFmpeg-Builds/FFmpeg-Builds,
+  licensed under the GNU Lesser General Public License v3 or later.
+  macOS: static builds redistributed by https://github.com/eugeneware/ffmpeg-static (release b6.1.1;
+  evermeet.cx for Intel, osxexperts.net for Apple silicon). They include GPL components (x264),
+  so the ffmpeg binary is licensed under the GNU General Public License v3 or later.
+  Lunii Pack Creator runs it as a separate program.
+
+French voice "siwis" (medium), Piper voice packaged by the sherpa-onnx project
+  Trained on the SIWIS French Speech Synthesis Database
+  (https://datashare.is.ed.ac.uk/handle/10283/2353), licensed CC BY 4.0.
+  Piper: https://github.com/rhasspy/piper (MIT). Model card: voices/vits-piper-fr_FR-siwis-medium/MODEL_CARD
+
+sherpa-onnx (speech synthesis runtime), Apache License 2.0
+  https://github.com/k2-fsa/sherpa-onnx (includes ONNX Runtime, MIT, and espeak-ng data, GPL v3)
+
+@napi-rs/canvas (card rendering, Skia), MIT
+  https://github.com/Brooooooklyn/canvas
+
+Quicksand font, SIL Open Font License 1.1. See fonts/OFL.txt.
+  https://github.com/andrew-paglinawan/QuicksandFamily
+
+Electron, MIT. React, MIT. fast-xml-parser, MIT.

@@ -1,0 +1,31 @@
+{
+  "name": "@lpc/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/main.cjs",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && electron .",
+    "package:win": "node scripts/package.mjs --target=win",
+    "package:mac-dir": "node scripts/package.mjs --mac-dir",
+    "package:mac-arm64": "node scripts/package.mjs --target=mac-arm64",
+    "package:mac-x64": "node scripts/package.mjs --target=mac-x64",
+    "package:linux": "node scripts/package.mjs --target=linux"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "*",
+    "fast-xml-parser": "*",
+    "sherpa-onnx-node": "1.13.8"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.1"
+  }
+}
